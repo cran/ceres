@@ -1,0 +1,75 @@
+Package: ceres
+Type: Package
+Title: An Interface to 'Ceres Solver' for Non-Linear Least Squares and
+        Optimization
+Version: 0.1.0
+Date: 2026-11-06
+Authors@R: c(
+    person("Satyaprakash", "Nayak", role = c("aut", "cre"),
+           email = "satyaprakash.nayak@gmail.com"),
+    person("Google Inc.", role = "cph",
+           comment = "Ceres Solver, bundled in src/ceres-solver-2.2.0.tar.gz"),
+    person("Sameer", "Agarwal", role = "ctb",
+           comment = "Ceres Solver"),
+    person("Keir", "Mierle", role = "ctb",
+           comment = "Ceres Solver"),
+    person("The Ceres Solver authors", role = "ctb",
+           comment = "Ceres Solver; see inst/COPYRIGHTS"),
+    person("The Abseil Authors", role = "cph",
+           comment = "fixed_array.h and memory.h in Ceres Solver (Apache-2.0)"),
+    person("Sergiu", "Deitsch", role = "cph",
+           comment = "FindMETIS.cmake in Ceres Solver (MIT)"),
+    person("Bogdan", "Cristea", role = "cph",
+           comment = "iOS.cmake in Ceres Solver (BSD-3-Clause)"),
+    person("LTE Engineering Software", role = "cph",
+           comment = "iOS.cmake in Ceres Solver (BSD-3-Clause)"),
+    person("Kitware, Inc.", role = "cph",
+           comment = "iOS.cmake in Ceres Solver (BSD-3-Clause)"),
+    person("Insight Software Consortium", role = "cph",
+           comment = "iOS.cmake in Ceres Solver (BSD-3-Clause)"),
+    person("Ken Martin, Will Schroeder and Bill Lorensen", role = "cph",
+           comment = "FindTBB.cmake in Ceres Solver, from VTK (BSD-3-Clause)"))
+Description: Provides an interface to the 'Ceres Solver' C++ library
+    <https://github.com/ceres-solver/ceres-solver>. 'Ceres Solver' is an open
+    source library for modeling and solving large, complicated optimization
+    problems. It can solve non-linear least squares problems with bounds
+    constraints and general unconstrained optimization problems. It is a
+    mature, feature rich and high-performance library that has been used in
+    production at Google since 2010. Non-linear least squares problems with
+    residuals written in R can be solved with ceres_nls(), with optional
+    bounds and robust loss functions. The bundled library is built from source
+    and can also be used from C++ through 'Rcpp', either with Rcpp::sourceCpp()
+    or from other packages.
+License: GPL (>= 3)
+Copyright: See the file inst/COPYRIGHTS for the copyright holders and
+        licenses of the bundled 'Ceres Solver' sources.
+SystemRequirements: cmake (>= 3.16), GNU make
+Biarch: true
+Encoding: UTF-8
+Imports: Rcpp, stats
+Suggests: RcppEigen, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+LinkingTo: Rcpp, RcppEigen
+RoxygenNote: 7.2.0
+NeedsCompilation: yes
+Packaged: 2026-11-07 03:19:50 UTC; quantilogy
+Author: Satyaprakash Nayak [aut, cre],
+  Google Inc. [cph] (Ceres Solver, bundled in
+    src/ceres-solver-2.2.0.tar.gz),
+  Sameer Agarwal [ctb] (Ceres Solver),
+  Keir Mierle [ctb] (Ceres Solver),
+  The Ceres Solver authors [ctb] (Ceres Solver; see inst/COPYRIGHTS),
+  The Abseil Authors [cph] (fixed_array.h and memory.h in Ceres Solver
+    (Apache-2.0)),
+  Sergiu Deitsch [cph] (FindMETIS.cmake in Ceres Solver (MIT)),
+  Bogdan Cristea [cph] (iOS.cmake in Ceres Solver (BSD-3-Clause)),
+  LTE Engineering Software [cph] (iOS.cmake in Ceres Solver
+    (BSD-3-Clause)),
+  Kitware, Inc. [cph] (iOS.cmake in Ceres Solver (BSD-3-Clause)),
+  Insight Software Consortium [cph] (iOS.cmake in Ceres Solver
+    (BSD-3-Clause)),
+  Ken Martin, Will Schroeder and Bill Lorensen [cph] (FindTBB.cmake in
+    Ceres Solver, from VTK (BSD-3-Clause))
+Maintainer: Satyaprakash Nayak <satyaprakash.nayak@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-11-27 18:20:16 UTC
