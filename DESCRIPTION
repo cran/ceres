@@ -2,8 +2,8 @@ Package: ceres
 Type: Package
 Title: An Interface to 'Ceres Solver' for Non-Linear Least Squares and
         Optimization
-Version: 0.1.0
-Date: 2026-11-06
+Version: 0.1.1
+Date: 2026-12-05
 Authors@R: c(
     person("Satyaprakash", "Nayak", role = c("aut", "cre"),
            email = "satyaprakash.nayak@gmail.com"),
@@ -52,7 +52,7 @@ Config/testthat/edition: 3
 LinkingTo: Rcpp, RcppEigen
 RoxygenNote: 7.2.0
 NeedsCompilation: yes
-Packaged: 2026-11-07 03:19:50 UTC; quantilogy
+Packaged: 2026-12-05 17:39:41 UTC; quantilogy
 Author: Satyaprakash Nayak [aut, cre],
   Google Inc. [cph] (Ceres Solver, bundled in
     src/ceres-solver-2.2.0.tar.gz),
@@ -72,4 +72,4 @@ Author: Satyaprakash Nayak [aut, cre],
     Ceres Solver, from VTK (BSD-3-Clause))
 Maintainer: Satyaprakash Nayak <satyaprakash.nayak@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-27 18:20:16 UTC
+Date/Publication: 2026-12-05 18:10:02 UTC

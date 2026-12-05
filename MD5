@@ -1,8 +1,8 @@
-68b8f67688456ab6fdc45d84009bb0cc *DESCRIPTION
+8bf491f54e0146af86ac124add88db78 *DESCRIPTION
 212dc55deae5e39eb5a3bcf9192a1e3a *NAMESPACE
 ec3bf8e5c432ef29c26364dd3e2614db *R/RcppExports.R
 ed6bf3c98caacec33ee9d2147746263b *R/ceres-package.R
-240116b6f0253a4b6a66d04559cfa069 *R/ceres_nls.R
+5c555467fe321d5402776bd61aea6a61 *R/ceres_nls.R
 107cbb965ecddaac9213d7c2e1cba82d *R/flags.R
 b7ec35fc0416a892ab308eda1313f208 *README.md
 0da97709ec4ad89482a0714489319f72 *cleanup
@@ -10,7 +10,7 @@ b7ec35fc0416a892ab308eda1313f208 *README.md
 8f6de83647549285ae8de17ed9f7b79c *configure
 ed3830d5810cd3a15e3105ff4e4ef245 *configure.ac
 4aa045733e97a591301609a7b720dfba *configure.win
-0d0493af0d44a40feaa649e8171ed7fe *inst/COPYRIGHTS
+2fff0bcb65fe69ada7933499c300d443 *inst/COPYRIGHTS
 9bdd715a1f4c2a35c516d07360fd6991 *inst/examples/circle_fit.cpp
 a2c7f010a335be2f239d4f7910664b08 *inst/examples/covariance.cpp
 152534e9ddf1cdab79ad111f2d110989 *inst/examples/curve_fitting.cpp
@@ -28,9 +28,9 @@ a59f801cbdf66ec7d1fe1a2ca8f526b9 *man/ceres_helloworld.Rd
 b8997b842d35d8ef93112ad75e6dbd80 *src/Makevars.in
 d46d91863d0eecc6b374261c45aeca61 *src/Makevars.win
 cb7392c8a92a4e967247a753a507fde2 *src/RcppExports.cpp
-934c5ce9182042262eb7a0cc79eea14d *src/ceres-solver-2.2.0.tar.gz
+3bac70b31525a3f03afdf577912f7174 *src/ceres-solver-2.2.0.tar.gz
 8324bed3c1eff646529dad877d414f31 *src/ceres_helloworld.cpp
-09c8f525b21342a8ba2b79a22b3656d0 *src/ceres_nls.cpp
+41952b57249accaa8e35e454a787291d *src/ceres_nls.cpp
 318994ba38c9e3aa75c0041842ba1529 *src/scripts/ceres_cleanup.sh
 30b0da084cfa8610e5c4ddb76eb4769c *src/scripts/ceres_download.sh
 b078f0080f44b662b96aa5f3ca3d5383 *src/scripts/cmake_config.sh
@@ -48,4 +48,4 @@ ed43c7909ff88887d962d0eb6cbf7dcb *tests/testthat/test-iteration-callback.R
 59d1b5548abea91763d97dab5589a3ca *tests/testthat/test-robust-smoothing.R
 fa10d32019b45e7820c2bad9ea847705 *tests/testthat/test-rosenbrock.R
 01ef5968e7861e9b7ad23f7280c9233b *tools/cmake_call.sh
-b23f8af613c9347d686fe5234de5248b *tools/trim_ceres.sh
+f200b4a16a0a3a592725ac12530b70e9 *tools/trim_ceres.sh
